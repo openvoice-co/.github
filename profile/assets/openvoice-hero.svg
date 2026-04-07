@@ -1,0 +1,172 @@
+<svg width="1600" height="1020" viewBox="0 0 1600 1020" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="800" y1="0" x2="800" y2="1020" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F5EF"/>
+      <stop offset="1" stop-color="#F5F0E9"/>
+    </linearGradient>
+    <radialGradient id="glowLeft" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(244 280) rotate(90) scale(220 240)">
+      <stop stop-color="#BEF5D1" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#BEF5D1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRight" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1368 252) rotate(90) scale(250 270)">
+      <stop stop-color="#D8EEFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#D8EEFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="buttonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1172 928) rotate(90) scale(148 220)">
+      <stop stop-color="#E8F6FF" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#E8F6FF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-40" y="-40" width="1680" height="1100" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dy="8"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.101961 0 0 0 0 0.156863 0 0 0 0 0.254902 0 0 0 0.12 0"/>
+      <feBlend in2="SourceGraphic" result="shape"/>
+    </filter>
+    <filter id="cardShadow" x="-40" y="-40" width="1680" height="1100" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feOffset dy="14"/>
+      <feGaussianBlur stdDeviation="22"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0823529 0 0 0 0 0.129412 0 0 0 0 0.223529 0 0 0 0.14 0"/>
+      <feBlend in2="SourceGraphic" result="shape"/>
+    </filter>
+    <pattern id="grid" width="78" height="78" patternUnits="userSpaceOnUse">
+      <path d="M78 0H0V78" stroke="#C9D4DF" stroke-opacity="0.22"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="1020" fill="url(#bg)"/>
+  <rect width="1600" height="1020" fill="url(#grid)"/>
+  <ellipse cx="246" cy="292" rx="224" ry="220" fill="url(#glowLeft)"/>
+  <ellipse cx="1368" cy="256" rx="244" ry="234" fill="url(#glowRight)"/>
+  <ellipse cx="1172" cy="928" rx="256" ry="156" fill="url(#buttonGlow)"/>
+
+  <g filter="url(#softShadow)">
+    <rect x="0" y="0" width="1600" height="88" fill="#F8F5EF"/>
+    <path d="M0 88H1600" stroke="#E4DDD2"/>
+  </g>
+
+  <g>
+    <rect x="146" y="32" width="36" height="36" rx="10" fill="#0FA47C"/>
+    <rect x="154" y="45" width="4" height="12" rx="2" fill="white"/>
+    <rect x="161" y="40" width="4" height="21" rx="2" fill="white"/>
+    <rect x="168" y="35" width="4" height="31" rx="2" fill="white"/>
+    <rect x="175" y="40" width="4" height="21" rx="2" fill="white"/>
+    <text x="196" y="57" fill="#182748" font-size="22" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Open</text>
+    <text x="250" y="57" fill="#0FA47C" font-size="22" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Voice</text>
+  </g>
+
+  <g fill="#7B8CAB" font-size="18" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+    <text x="430" y="58">Product</text>
+    <text x="519" y="58">Integrations</text>
+    <text x="635" y="58">Results</text>
+    <text x="722" y="58">FAQ</text>
+  </g>
+
+  <text x="1288" y="58" fill="#47597B" font-size="18" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Sign in</text>
+
+  <g filter="url(#softShadow)">
+    <rect x="1362" y="20" width="118" height="48" rx="18" fill="#17284A"/>
+  </g>
+  <text x="1385" y="50" fill="white" font-size="18" font-weight="600" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Book Demo</text>
+
+  <g filter="url(#cardShadow)">
+    <rect x="720" y="98" width="208" height="40" rx="20" fill="#F9FAFB"/>
+    <rect x="732" y="111" width="8" height="8" rx="4" fill="#2DD4A8"/>
+    <text x="750" y="120" fill="#7A8BA8" font-size="12" font-weight="700" letter-spacing="1.6" font-family="Avenir Next, Segoe UI, Arial, sans-serif">BUILT FOR SPEED</text>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="120" y="100" width="190" height="78" rx="26" fill="#E3F5E7" fill-opacity="0.8" stroke="white" stroke-opacity="0.88" stroke-width="1.5"/>
+    <rect x="140" y="115" width="50" height="50" rx="18" fill="#D5F0DB"/>
+    <text x="159" y="146" fill="#388D67" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">D</text>
+    <text x="206" y="135" fill="#3E8D6C" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Dr. Sarah</text>
+    <text x="206" y="158" fill="#7C94A1" font-size="14" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Dentist</text>
+    <path d="M306 182L299 165L315 170L309 173L313 179L306 182Z" fill="#B9FFEF"/>
+    <path d="M306 182L299 165L315 170L309 173L313 179L306 182Z" stroke="white" stroke-width="1.5"/>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="1318" y="94" width="186" height="78" rx="26" fill="#DDEEFF" fill-opacity="0.72" stroke="white" stroke-opacity="0.9" stroke-width="1.5"/>
+    <rect x="1336" y="110" width="50" height="50" rx="18" fill="#CFE5F8"/>
+    <text x="1354" y="141" fill="#3B7AB3" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">M</text>
+    <text x="1401" y="129" fill="#3980BB" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Maya T.</text>
+    <text x="1401" y="152" fill="#7C94A1" font-size="14" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Scheduler</text>
+    <path d="M1510 176L1503 159L1519 164L1513 167L1517 173L1510 176Z" fill="#B7DDFF"/>
+    <path d="M1510 176L1503 159L1519 164L1513 167L1517 173L1510 176Z" stroke="white" stroke-width="1.5"/>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="166" y="842" width="184" height="74" rx="26" fill="#E8E1FF" fill-opacity="0.72" stroke="white" stroke-opacity="0.92" stroke-width="1.5"/>
+    <rect x="184" y="857" width="50" height="50" rx="18" fill="#F0EAFF"/>
+    <text x="205" y="888" fill="#7855DB" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">P</text>
+    <text x="248" y="877" fill="#6C59F3" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Priya K.</text>
+    <text x="248" y="900" fill="#7C94A1" font-size="14" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Front Desk</text>
+    <path d="M356 921L349 904L365 909L359 912L363 918L356 921Z" fill="#C5BEFF"/>
+    <path d="M356 921L349 904L365 909L359 912L363 918L356 921Z" stroke="white" stroke-width="1.5"/>
+  </g>
+
+  <g filter="url(#cardShadow)">
+    <rect x="1265" y="842" width="188" height="74" rx="26" fill="#FFE9A8" fill-opacity="0.72" stroke="white" stroke-opacity="0.92" stroke-width="1.5"/>
+    <rect x="1284" y="857" width="50" height="50" rx="18" fill="#FFF1C8"/>
+    <text x="1303" y="888" fill="#D8941C" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">J</text>
+    <text x="1349" y="877" fill="#D28A15" font-size="18" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">James L.</text>
+    <text x="1349" y="900" fill="#7C94A1" font-size="14" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Office Mgr</text>
+    <path d="M1458 922L1451 905L1467 910L1461 913L1465 919L1458 922Z" fill="#FFCF68"/>
+    <path d="M1458 922L1451 905L1467 910L1461 913L1465 919L1458 922Z" stroke="white" stroke-width="1.5"/>
+  </g>
+
+  <text x="800" y="258" text-anchor="middle" fill="#16264A" font-size="76" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+    <tspan x="800" dy="0">AI Receptionist for</tspan>
+    <tspan x="800" dy="82">Dental Clinics</tspan>
+  </text>
+
+  <text x="800" y="436" text-anchor="middle" fill="#7A8DAE" font-size="22" font-weight="500" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+    <tspan x="800" dy="0">OpenVoice answers patient calls, books appointments, and handles front-desk</tspan>
+    <tspan x="800" dy="38">questions 24/7 for dental clinics, so new patients, reschedules, and urgent</tspan>
+    <tspan x="800" dy="38">callbacks do not fall through.</tspan>
+  </text>
+
+  <g filter="url(#softShadow)">
+    <rect x="626" y="540" width="160" height="56" rx="18" fill="#17284A"/>
+    <rect x="804" y="540" width="198" height="56" rx="18" fill="#F9FAFB" stroke="#D3DDEB" stroke-width="1.5"/>
+  </g>
+  <text x="667" y="576" fill="white" font-size="18" font-weight="600" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Book a Demo</text>
+
+  <g>
+    <rect x="842" y="558" width="16" height="20" rx="4" stroke="#5A6E8F" stroke-width="2.5"/>
+    <path d="M850 580V586" stroke="#5A6E8F" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M844 586H856" stroke="#5A6E8F" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="872" y="576" fill="#435777" font-size="18" font-weight="600" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Secure Sign In</text>
+
+  <g filter="url(#softShadow)">
+    <rect x="690" y="636" width="252" height="300" rx="26" fill="#3B3A3A"/>
+    <rect x="706" y="654" width="220" height="264" rx="22" fill="#232222"/>
+    <rect x="722" y="672" width="188" height="128" rx="18" fill="#171717"/>
+    <rect x="722" y="818" width="188" height="54" rx="14" fill="#4A4949"/>
+    <circle cx="737" cy="697" r="15" fill="#FEFDF9"/>
+    <rect x="730" y="688" width="14" height="18" rx="5" fill="#0FA47C"/>
+    <rect x="734" y="692" width="2.5" height="10" rx="1.25" fill="white"/>
+    <rect x="738" y="690" width="2.5" height="14" rx="1.25" fill="white"/>
+    <rect x="742" y="688" width="2.5" height="18" rx="1.25" fill="white"/>
+    <text x="758" y="732" fill="#8D8D8D" font-size="18" font-weight="600" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Hi there.</text>
+    <text x="738" y="776" fill="#F2F1EF" font-size="25" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">
+      <tspan x="738" dy="0">What can I help</tspan>
+      <tspan x="738" dy="28">with?</tspan>
+    </text>
+    <path d="M816 844V832" stroke="#B8F0E3" stroke-width="3.2" stroke-linecap="round"/>
+    <rect x="810" y="824" width="12" height="16" rx="6" stroke="#B8F0E3" stroke-width="3.2"/>
+    <path d="M806 840C806 848 811 854 816 854C821 854 826 848 826 840" stroke="#B8F0E3" stroke-width="3.2" stroke-linecap="round"/>
+    <circle cx="907" cy="926" r="16" fill="#F2D7DC" fill-opacity="0.88"/>
+    <path d="M902 930L912 920" stroke="#C46C7B" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M902 920L912 930" stroke="#C46C7B" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(980 714)">
+    <path d="M0 34C14 18 36 20 43 36C48 47 42 63 29 65C15 67 6 57 8 46C10 39 17 36 23 39C28 41 31 46 29 51" stroke="#9FB3CC" stroke-width="2" stroke-dasharray="3 4" fill="none"/>
+    <path d="M3 84C12 67 29 67 36 75" stroke="#9FB3CC" stroke-width="2" stroke-dasharray="3 4" fill="none"/>
+    <text x="72" y="46" fill="#4B6083" font-size="22" font-style="italic" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">Try</text>
+    <text x="72" y="80" fill="#4B6083" font-size="24" font-style="italic" font-weight="700" font-family="Avenir Next, Segoe UI, Arial, sans-serif">OpenVoice</text>
+    <text x="72" y="118" fill="#A3B4C9" font-size="12" font-weight="600" letter-spacing="3.2" font-family="Avenir Next, Segoe UI, Arial, sans-serif">CLICK ONCE</text>
+    <text x="72" y="140" fill="#A3B4C9" font-size="12" font-weight="600" letter-spacing="3.2" font-family="Avenir Next, Segoe UI, Arial, sans-serif">AND TALK</text>
+  </g>
+</svg>
